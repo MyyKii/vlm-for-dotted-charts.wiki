@@ -50,28 +50,28 @@ We use **GitHub Issues for ongoing work** and **this Project Log for meeting sum
 ```markdown
 ### YYYY-MM-DD — Week X
 
-**Participants:** ...
+**Participants:** ...  
 **Next meeting:** YYYY-MM-DD
 
 #### Progress and Key Findings
 
-*What did we achieve or learn since the previous meeting? Summarize only the relevant takeaways and their implications.*
+*What did we achieve or learn since the previous meeting? Summarize the most important outcomes from GitHub Issues and their implications for our research.*
 
-| Issue | Key finding / outcome | Relevance to our research |
+| Issue / Reference | Key finding / outcome | Relevance to our research |
 | --- | --- | --- |
 | [#XX](ISSUE_URL) | ... | ... |
 
 #### Discussion and Decisions
 
-*What did we conclude or decide based on our findings, and why?*
+*What conclusions or methodological decisions did we reach based on these findings, and why?*
 
-| Topic | Conclusion / decision | Reasoning / evidence |
+| Topic | Conclusion / decision | Reasoning |
 | --- | --- | --- |
 | ... | ... | ... |
 
 #### Open Questions and Challenges (if relevant)
 
-*What remains unclear, problematic, or requires further investigation?*
+*What remains unresolved, and what challenges could affect our research?*
 
 | Question / challenge | Current understanding |
 | --- | --- |
@@ -79,11 +79,6 @@ We use **GitHub Issues for ongoing work** and **this Project Log for meeting sum
 
 #### Next Research Direction
 
-*Briefly summarize what the team intends to investigate or achieve next and why. Concrete tasks are created and tracked in GitHub Issues.*
-
+*What should we investigate or achieve next, and why? Concrete tasks, responsibilities, and progress are managed exclusively in GitHub Issues.*
 ...
 ```
-
-## Meeting History
-
-*Meeting entries are added chronologically, with the most recent meeting at the bottom.*
