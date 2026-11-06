@@ -31,7 +31,7 @@
 
 #### Tasks Until the Next Meeting
 
-**Next meeting:** TBD — agree on the date on 2026-11-06.
+**Next meeting:** 2026-11-10, 6pm.
 
 | ID | Task / expected result | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
