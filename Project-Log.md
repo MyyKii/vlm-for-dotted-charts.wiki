@@ -2,7 +2,7 @@
 
 **LMU Munich · Winter Semester 2026/27**
 
-The [technical blueprint](blueprint.md) describes the intended research approach and architecture. **This log records what actually happened:** individual contributions, experimental findings, problems, team decisions, and the work agreed for the next meeting. It grows chronologically and serves as the source for university status updates.
+The technical blueprint describes the intended research approach and architecture. **This log records what actually happened:** individual contributions, experimental findings, problems, team decisions, and the work agreed for the next meeting. It grows chronologically and serves as the source for university status updates.
 
 ## How We Use This Log
 
