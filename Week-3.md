@@ -1,4 +1,3 @@
-**Status:** Meeting scheduled; no decisions or assignments confirmed yet.
 **Participants:** To record
 **Note-taker:** To assign
 
