@@ -36,8 +36,8 @@ Until Week 4, the focus is on **establishing a well-founded starting point for d
 
 The main investigations are:
 
-- **[Dataset Research](DATASET_ISSUE_URL):** Compare candidate event logs and recommend an initial dataset and split strategy.
-- **[VLM Training & Pattern Research](VLM_RESEARCH_ISSUE_URL):** Investigate visual patterns, annotation methods, training-data representations, and relevant literature.
+- **[Dataset Research](#1):** Compare candidate event logs and recommend an initial dataset and split strategy.
+- **[VLM Training & Pattern Research](#2):** Investigate visual patterns, annotation methods, training-data representations, and relevant literature.
 - **GPU availability:** Clarify available computing resources and contact the supervisor. Ownership of this follow-up still needs confirmation.
 
 Detailed findings, references, discussions, and task progress are maintained in the corresponding GitHub Issues and will be reviewed at the next meeting.
