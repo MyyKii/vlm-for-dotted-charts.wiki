@@ -8,7 +8,7 @@
 
 | Issue / Reference | Key finding / outcome | Relevance to our research |
 | --- | --- | --- |
-| `chore/project-setup` | Prepared the initial repository structure, dependencies, technical blueprint, and project documentation. Source code (`src/`) is separated from datasets and generated artifacts (`data/`). Team review and integration were still pending. | Establishes a shared foundation for implementing and evaluating the research pipeline. |
+| Creating the Repo + `chore/project-setup` | Prepared the initial repository structure, dependencies, technical blueprint, and project documentation. Source code (`src/`) is separated from datasets and generated artifacts (`data/`). Team review and integration were still pending. | Establishes a shared foundation for implementing and evaluating the research pipeline. |
 
 #### Discussion and Decisions
 
