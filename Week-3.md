@@ -35,8 +35,8 @@
 
 | ID | Task / expected result | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
-| T-01 | Compare candidate event logs and recommend a starting dataset and split strategy. | TBD | TBD | Proposed |
-| T-02 | Propose one initial visual pattern and a checkable ground-truth annotation method. | TBD | TBD | Proposed |
+| T-01 | Compare candidate event logs and recommend a starting dataset and split strategy. | Tommy | 2026-11-10 | Todo |
+| T-02 | General Research (Training VLM, Patterns, etc) | Mohsin | 2026-11-10 | Todo |
 | T-03 | Render one Dotted Chart and verify the annotation in final image coordinates. | TBD | TBD | Proposed |
 | T-04 | Confirm GPU access and run a minimal Qwen2.5-VL zero-shot inference. | TBD | TBD | Proposed |
 | T-05 | Investigate a minimal QLoRA training setup and document resource requirements. | TBD | TBD | Proposed |
