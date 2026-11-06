@@ -37,5 +37,5 @@
 | --- | --- | --- | --- | --- |
 | T-01 | Compare candidate event logs and recommend a starting dataset and split strategy. | Tommy | 2026-11-10 | Todo |
 | T-02 | General Research (Training VLM, Patterns, etc) | Mohsin, Markus | 2026-11-10 | Todo |
-| T-03 | Confirm GPU access  | TBD | TBD | Proposed |
+| T-03 | Confirm GPU access, write an e-mail to our supervisor  | Lovepreet? | 2016-11-10 | Todo |
 
