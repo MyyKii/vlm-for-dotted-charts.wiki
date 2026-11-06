@@ -33,7 +33,6 @@
 #### Tasks Until the Next Meeting
 
 **Next meeting:** TBD — agree on the date on 2026-11-06.
-**The following tasks are suggestions, not commitments.** Confirm scope, owner, and deadline during the meeting; remove or replace anything that is not agreed.
 
 | ID | Task / expected result | Owner | Due | Status |
 | --- | --- | --- | --- | --- |
