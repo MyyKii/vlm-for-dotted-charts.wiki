@@ -1,5 +1,5 @@
-**Participants:** To record
-**Note-taker:** To assign
+**Participants:** Mohsin, Tommy, Markus
+**Note-taker:** Markus
 
 #### Decisions and Reasoning
 
