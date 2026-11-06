@@ -1,6 +1,6 @@
 **LMU Munich · Winter Semester 2026/27**
 
-The [technical blueprint](blueprint.md) defines our research objectives and conceptual approach.
+The technical blueprint defines our research objectives and conceptual approach.
 
 This Project Log documents the **evolution of our research**: what we learned, which challenges emerged, why we made certain decisions, and how our research direction developed over time.
 
