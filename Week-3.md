@@ -1,41 +1,43 @@
-**Participants:** Mohsin, Tommy, Markus
-**Note-taker:** Markus
+### 2026-11-06 — Week 3
 
-#### Decisions and Reasoning
+**Participants:** Mohsin, Tommy, Markus  
+**Note-taker:** Markus  
+**Next meeting:** 2026-11-10, 18:00 (Week 4)
 
-*Use these initial questions as discussion prompts. They do **not** prescribe the outcome. Record the actual decision and why it was made, or leave it `Open` with a concrete follow-up task.*
+#### Progress and Key Findings
 
-| ID | Topic / questions to resolve | Decision / current conclusion | Reasoning / evidence | Status |
-| --- | --- | --- | --- | --- |
-| D-01 | **Datasets:** Which synthetic or real event logs should we start with? How will related chart variants stay in the same data split? | TBD | TBD | Open |
-| D-02 | **Patterns and labeling:** Which first pattern(s)? Controlled injection, manual labeling, or hybrid? How do we validate bounding boxes, including ambiguous and negative examples? | TBD | TBD | Open |
-| D-03 | **Training data:** Full charts, crops, or both? Multiple views of the same log? Should metadata, log data, plotting code, or explanation traces be included, and what risks ground-truth leakage? Have we found better approaches in the literature? | TBD | TBD | Open |
-| D-04 | **Training and compute:** Which GPUs/clusters can we use? Who verifies access? What is the smallest zero-shot and QLoRA smoke test (initially Qwen2.5-VL-3B)? | TBD | TBD | Open |
-| D-05 | **Evaluation and first milestone:** Which baselines and metrics are feasible? How will we assess localization ambiguity and generalization to real logs? What should the first end-to-end demonstration include? | TBD | TBD | Open |
-
-#### Problems and Open Questions (if relevant)
-
-*Add only problems that need a shared decision, investigation, or change in approach. Individual troubleshooting belongs in the work updates below.*
-
-| Problem / question | What was tried or discussed | Result / next investigation |
+| Issue / Reference | Key finding / outcome | Relevance to our research |
 | --- | --- | --- |
-| — | — | — |
+| `chore/project-setup` | Prepared the initial repository structure, dependencies, technical blueprint, and project documentation. Source code (`src/`) is separated from datasets and generated artifacts (`data/`). Team review and integration were still pending. | Establishes a shared foundation for implementing and evaluating the research pipeline. |
 
-#### Individual Work Updates — Until the Next Meeting
+#### Discussion and Decisions
 
-*Each contributor adds updates **here**, above the task list, as work is completed. The first line captures the preparation already reported before the initial meeting; confirm its contributor and update the evidence when a commit or PR exists.*
+The meeting focused on identifying the main research questions and defining the next investigation priorities. **No final methodological choices were documented yet.**
 
-| Date | Contributor | Task | Result / finding | Evidence | Blocker / next action |
-| --- | --- | --- | --- | --- | --- |
-| 2026-11-05 | To confirm | Project setup | Prepared repository structure, initial documentation, dependencies, and a proposed separation between source code (`src/`) and datasets/artifacts (`data/`). | `README.md`, `.gitignore`, `pyproject.toml`, `requirements.txt`, `docs/blueprint.md`; branch `chore/project-setup` | Team review and integration pending. |
+| Topic | Conclusion / current direction | Reasoning |
+| --- | --- | --- |
+| Dataset selection | Investigate suitable synthetic and real-world event logs before selecting an initial dataset. | Dataset characteristics and potential data leakage must be understood before defining the training and evaluation setup. |
+| Patterns and VLM training | Investigate candidate visual patterns, annotation strategies, and alternative VLM training approaches. | The appropriate representation and supervision strategy remain unclear and require further literature research. |
+| Computing resources | Clarify available GPU resources and contact the supervisor regarding access. | Available compute will influence feasible model sizes and fine-tuning experiments. |
 
-#### Tasks Until the Next Meeting
+#### Open Questions and Challenges
 
-**Next meeting:** 2026-11-10, 6pm.
+| Question / challenge | Current understanding |
+| --- | --- |
+| **Datasets and splitting** | Which synthetic or real event logs are suitable? How can related chart variants be kept within the same train, validation, or test split? |
+| **Patterns and labeling** | Which patterns should we investigate first? Should we use synthetic injection, manual labeling, or a hybrid approach? How can bounding boxes and ambiguous or negative examples be validated? |
+| **Training data and methodology** | Should we train on full charts, crops, or multiple views? Could metadata, raw event logs, plotting code, or explanation traces improve performance? How can we prevent ground-truth leakage? What alternatives does the literature suggest? |
+| **Model training and compute** | Which GPUs or clusters are available? What would be a feasible initial zero-shot and QLoRA experiment, potentially using Qwen2.5-VL-3B? |
+| **Evaluation and first milestone** | Which baselines and metrics should be used? How can we evaluate localization ambiguity and generalization to real logs? What should the first end-to-end demonstration achieve? |
 
-| ID | Task / expected result | Owner | Due | Status |
-| --- | --- | --- | --- | --- |
-| T-01 | Compare candidate event logs and recommend a starting dataset and split strategy. | Tommy | 2026-11-10 | Todo |
-| T-02 | General Research (Training VLM, Patterns, etc) | Mohsin, Markus | 2026-11-10 | Todo |
-| T-03 | Confirm GPU access, write an e-mail to our supervisor  | Lovepreet? | 2016-11-10 | Todo |
+#### Next Research Direction
 
+Until Week 4, the focus is on **establishing a well-founded starting point for dataset selection and VLM training**, rather than committing prematurely to a specific implementation.
+
+The main investigations are:
+
+- **[Dataset Research](DATASET_ISSUE_URL):** Compare candidate event logs and recommend an initial dataset and split strategy.
+- **[VLM Training & Pattern Research](VLM_RESEARCH_ISSUE_URL):** Investigate visual patterns, annotation methods, training-data representations, and relevant literature.
+- **GPU availability:** Clarify available computing resources and contact the supervisor. Ownership of this follow-up still needs confirmation.
+
+Detailed findings, references, discussions, and task progress are maintained in the corresponding GitHub Issues and will be reviewed at the next meeting.
